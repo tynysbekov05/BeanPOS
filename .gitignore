@@ -1,0 +1,21 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+.avalonia-build-tasks/
+TestResults/
+publish/
+
+# Local IDE and OS files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+
+# Local databases and settings
+*.db
+*.db-*
+*.sqlite*
+.env
+.env.*
